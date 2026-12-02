@@ -21,4 +21,4 @@ Focused on **Reinforcement Learning**, **World Models (JEPA)**, and **First-Prin
 ---
 
 #### Connect
-[ResearchGate](https://www.researchgate.net/publication/418711199_Squared_Sense_Multi-LOD_3D_Voxel_Representation_Learning_for_Embodied_World_Models) · [LinkedIn](https://www.linkedin.com/) · `algorithmic1452@gmail.com`
+[ResearchGate](https://www.researchgate.net/profile/Aryan-Mishra-34) · [LinkedIn](https://www.linkedin.com/in/aryanmishra1452/) · `algorithmic1452@gmail.com`
